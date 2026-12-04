@@ -44,3 +44,7 @@ next-env.d.ts
 
 packages/chat/docs
 .deepsec
+
+# vite-doctor cache
+.vite-doctor/
+.nuxt/
